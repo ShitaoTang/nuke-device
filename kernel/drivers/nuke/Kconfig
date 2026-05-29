@@ -1,0 +1,13 @@
+config NUKE
+	tristate "Nuclear Launch PCI device driver"
+	depends on PCI
+	help
+	  This driver supports the Nuclear Launch Device (1234:11e9)
+	  emulated by QEMU. It demonstrates PCI probe, MMIO register
+	  access, DMA, interrupt handling, wait queues, and character
+	  device registration.
+
+	  To compile this driver as a module, choose M here:
+	  the module will be called nuke.
+
+	  The device appears as /dev/nuke0.
